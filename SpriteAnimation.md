@@ -59,6 +59,7 @@ declare SpriteAnimation {
         tiles = 6 6; ` The source image is comprised of 6 x 6 frames (36 total)
     }
 }
+```
 
 ## Binary Format
 
