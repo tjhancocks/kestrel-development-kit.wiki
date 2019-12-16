@@ -47,7 +47,18 @@ If the `SpriteAnimation` defines the size of a frame, and the number of frames t
 | `sprites` | `resource_reference` | A reference to the image resource that should be used for the sprites. |
 | `masks` | `resource_reference` | A reference to the image resource that should be used for the sprite masks. _This field is deprecated in Kestrel, but required for Nova._ |
 | `size` | `integer`, `integer` | Defines the size of the frames of the sprite. The first value specified is the width, the second is the height. |
-| `tiles` | `integer`, `integer` | Defines the number of the frames in the horizontal and vertical axises within the source image. The first value specified is the number of frames in the horizontal direction, the second is the number of frames in the vertical direction.. |
+| `tiles` | `integer`, `integer` | Defines the number of the frames in the horizontal and vertical axises within the source image. The first value specified is the number of frames in the horizontal direction, the second is the number of frames in the vertical direction. |
+
+An example of how this resource is used in KDL is
+
+```kdl
+declare SpriteAnimation {
+    new (id = #128, name = "Example Sprite") {
+        sprites = #128; ` Use PICT #128 as the source
+        size = 50 50; ` Each frame is 50x50px
+        tiles = 6 6; ` The source image is comprised of 6 x 6 frames (36 total)
+    }
+}
 
 ## Binary Format
 
