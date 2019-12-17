@@ -1,0 +1,1 @@
+All information found in this wiki pertains to the Kestrel Development Kit and the Kestrel Game Engine. Whilst a lot of this information is based upon, we make no promises as to the validity of this information with regards to _Nova_.
