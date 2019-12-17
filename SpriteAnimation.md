@@ -1,4 +1,3 @@
-## Resource Description
 The `SpriteAnimation` resource is used to encode animation information about a given sprite. It references a single image resource and specifies how the image should be divided and the geometry of each individual frame.
 
 The following represents a source image.
